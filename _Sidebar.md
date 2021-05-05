@@ -1,5 +1,5 @@
 ## Alien's Journey: Escape
 
- - [Home](#home)
+ - [Home](Home)
  - [Game Concept Document]()
  - [Game Design Document]()
