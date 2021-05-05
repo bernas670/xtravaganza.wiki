@@ -1,10 +1,10 @@
 # Game Concept Document 
 
-**By Team B**:
-Bernardo Moreira, up201604014@fe.up.pt
-Bernardo Santos, up201706534@fe.up.pt
-Carlos Albuquerque, up201706735@fe.up.pt
-Cláudia Mamede, up201604832@fe.up.pt
+**By Team B**:  
+Bernardo Moreira, up201604014@fe.up.pt  
+Bernardo Santos, up201706534@fe.up.pt  
+Carlos Albuquerque, up201706735@fe.up.pt  
+Cláudia Mamede, up201604832@fe.up.pt  
 Sofia Monteiro, up201705165@fba.up.pt
 
 ## Premise
