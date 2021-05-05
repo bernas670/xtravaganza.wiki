@@ -1,0 +1,1 @@
+Welcome to Alien's Journey: Escape wiki!
