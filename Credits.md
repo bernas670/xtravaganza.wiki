@@ -1,0 +1,1 @@
+Talk about everything that was outsourced and give credits to its authors (scripts, libraries, etc.)
