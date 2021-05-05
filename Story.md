@@ -1,1 +1,1 @@
-A page dedicated to the story of our beatiful game :D
+You are an alien. You wake up inside a container filled with a strange liquid 
