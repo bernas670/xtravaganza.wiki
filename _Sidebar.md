@@ -1,4 +1,4 @@
-# Alien's Journey: Escape
+## Alien's Journey: Escape
 
  - [Home]()
  - [Game Concept Document]()
