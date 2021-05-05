@@ -1,11 +1,14 @@
 # Game Concept Document 
 
 **By Team B**:  
-Bernardo Moreira, up201604014@fe.up.pt  
-Bernardo Santos, up201706534@fe.up.pt  
-Carlos Albuquerque, up201706735@fe.up.pt  
-Cláudia Mamede, up201604832@fe.up.pt  
-Sofia Monteiro, up201705165@fba.up.pt
+* Bernardo Moreira, up201604014@fe.up.pt  
+* Bernardo Santos, up201706534@fe.up.pt  
+* Carlos Albuquerque, up201706735@fe.up.pt  
+* Cláudia Mamede, up201604832@fe.up.pt  
+* Sofia Monteiro, up201705165@fba.up.pt
+* Johannes Niermann, 
+* André Lima, 
+
 
 ## Premise
 An alien imprisoned in Area 51 wakes up to a new reality. A small mistake gives it an opportunity to escape. Run, jump and shoot your way through the enemies to reach your ship and leave Planet Earth. Along the way, you might discover upgrades to your alien suit and find out how you ended up there.
