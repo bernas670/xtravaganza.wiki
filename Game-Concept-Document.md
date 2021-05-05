@@ -6,8 +6,8 @@
 * Carlos Albuquerque, up201706735@fe.up.pt  
 * Cláudia Mamede, up201604832@fe.up.pt  
 * Sofia Monteiro, up201705165@fba.up.pt
-* Johannes Niermann, 
-* André Lima, 
+* Johannes Niermann, up202010539@fe.up.pt
+* André Lima, up201909483@fe.up.pt
 
 
 ## Premise
