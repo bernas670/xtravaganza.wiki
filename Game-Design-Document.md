@@ -1,4 +1,4 @@
-The game design document contains a lot of stuff!
+The game design document contains a lot of stuff! You can read about pretty much every aspect of the game. To make it easier to navigate the wiki we created a set of links to get you going! Good luck and have fun ;)
 
 ## Table of Contents
 The information is spread across multiple wiki pages. These include:
@@ -12,6 +12,3 @@ The information is spread across multiple wiki pages. These include:
 * [Project Plan](../Project-Plan) - project plan;
 * [Story](../Story) - story overview;
 * [Test Plan](../Test-Plan) - plan for tests and quality assurance;
-
-## Team
-To be filled...
