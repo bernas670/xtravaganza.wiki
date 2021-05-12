@@ -1,1 +1,1 @@
-You are an alien. You wake up inside a container filled with a strange liquid 
+You wake up confused, inside a strange facility unknown to your kind. You are an alien from the planet Prometheus II and from
