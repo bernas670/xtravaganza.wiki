@@ -4,6 +4,7 @@ Welcome to the Alien's Journey: Escape wiki! Here you can find everything relate
 The information is spread across multiple wiki pages. These include:
 * [Game Concept Document](./Game-Concept-Document)
 * [Game Design Document](./Game-Design-Document)
+  * [Story](./Story) - story overview;
   * [Character](./Character) - character information on abilities and items;
   * [Concept Art](./Concept-Art) - gallery of concept art created for the game;
   * [Game Engine](./Game-Engine) - game engine and technical information;
@@ -12,7 +13,6 @@ The information is spread across multiple wiki pages. These include:
   * [Game World](./Game-World) - game world description;
   * [Project Management](./Project-Management) - project management practices;
   * [Project Plan](./Project-Plan) - project plan;
-  * [Story](./Story) - story overview;
   * [Test Plan](./Test-Plan) - plan for tests and quality assurance;
 
 ## Team B
