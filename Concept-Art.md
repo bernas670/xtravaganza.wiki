@@ -16,5 +16,5 @@ A showcase of some of the game's artwork is presented below. Everything that you
 ![Game level with the alien ship and a lot of verticality](https://i.imgur.com/WAbhB0D.png)
 
 # Normals
-![Defining the face orientation of the meshes](https://drive.google.com/file/d/1HZqBdUlOvoQ6Pnd0CwoCZhBSE8UUX8_X/view?usp=sharing)
+![Defining the face orientation of the meshes]()
 
