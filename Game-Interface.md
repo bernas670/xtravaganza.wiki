@@ -12,7 +12,7 @@ ___TODO: add main menu image___
 The __Pause Menu__ is shown to the player when he pauses the game, and present three choices to the player:
  - Resume: resumes the game
  - Options: opens the __Options Menu__
- - Back To Menu: discard the current progress and return to the main menu
+ - Back To Menu: discard the current progress and return to the __Main Menu__
 
 ___TODO: add pause menu image___
 
@@ -27,7 +27,23 @@ ___TODO: add options menu image___
 
 The __Death Screen__ is displayed when the player dies and it offers two choices:
  - Respawn: player respawns at the beginning of the current level
- - Back To Menu: discard the current progress and return to the main menu
+ - Back To Menu: discard the current progress and return to the __Main Menu__
 
-## Player's UI
+___TODO: add death screen image___
 
+
+## In-Game Interface
+While playing the following information is presented to the player:
+ - HP: the amount of health points the player has
+ - Weapons List: what weapons the player is carrying 
+ - Equipped Weapon
+   - Name: name of the currently equipped weapon
+   - Clip: number of rounds the player has in the clip
+   - Ammo: number of extra rounds the player has
+ - Horizontal and Vertical Speeds
+
+___TODO: add gui image___
+
+During the game the player has to interact with two control modules, and even though we added some visual cues, we still decided to display a very short text telling the player how to interact with this objects.
+
+___TODO: add image of help text___
