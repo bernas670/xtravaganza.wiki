@@ -44,6 +44,10 @@ While playing the following information is presented to the player:
 
 ___TODO: add gui image___
 
+When the player picks up a power-up, the GUI also shows the power-up's icon while the effects are active.
+
+___TODO: add gui with power-up image___
+
 During the game the player has to interact with two control modules, and even though we added some visual cues, we still decided to display a very short text telling the player how to interact with this objects.
 
 ___TODO: add image of help text___
