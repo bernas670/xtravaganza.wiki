@@ -1,5 +1,3 @@
-# Characters
-
 <img align="left" src="https://i.imgur.com/WVxVwtv.png">
 
 ## Our player, Alien
