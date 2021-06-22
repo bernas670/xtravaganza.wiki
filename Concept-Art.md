@@ -72,7 +72,7 @@ Face orientation as not to show transparencies in the game
 # Level Design: Level Two (The Hangar)
 Level changer corridor 
 ![21](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/017559121994987.60d1e2cf5db70.png)
-Corridor entrance to the hangr
+Corridor entrance to the hangar
 ![22](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/aa5af5121994987.60d1e2cf5c6a0.png)
 General view of the hangar
 ![23](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/5e1258121994987.60d1e2cf5e634.png)
