@@ -20,7 +20,7 @@ Alien doesn't want to hurt weak and innocent people so when he does it, his skin
 
 **Melee**: The player can kick other characters if they are in close range (mouse right-click).
 
-**Other interactions w/ level**: The player can unlock doors and activate other actions (key E).
+**Other interactions w/ level**: The player can unlock doors and activate other actions (key E); in both cases, the Alien will receive feedback (the control panels of the tables will switch colors). While exploring the levels, the player will also activate/deactivate doors that will automatically open/close along the way.
 
 <br><br>
 
