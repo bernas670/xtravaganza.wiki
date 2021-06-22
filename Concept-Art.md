@@ -64,22 +64,35 @@ Study rooms
 ![18](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/206d04121994987.60d1024352bed.png)
 Map
 ![20](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/9adb15121994987.60d103242bf54.png)
+Material assignment to substitute the textures 
 ![20](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4dd52b121994987.60d1ea105e36f.png)
+Face orientation as not to show transparencies in the game
 ![20](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/964395121994987.60d1ea105dc49.png)
 
 # Level Design: Level Two (The Hangar)
+Level changer corridor 
 ![21](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/017559121994987.60d1e2cf5db70.png)
+Corridor entrance to the hangr
 ![22](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/aa5af5121994987.60d1e2cf5c6a0.png)
+General view of the hangar
 ![23](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/5e1258121994987.60d1e2cf5e634.png)
-![24](	https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/86a7ac121994987.60d1e2cf5bec7.png)
+Below level floor view
+![24](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/86a7ac121994987.60d1e2cf5bec7.png)
+Terminal to activate the Ship
 ![25](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/b57e77121994987.60d1e2cf5cdb1.png)
+Escape
 ![26](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/9c0e11121994987.60d1e2cf5d35f.png)
+Map
 ![27](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/5db25c121994987.60d1e2cf5b630.png)
+Material assignment to substitute the textures 
 ![28](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/2dab20121994987.60d1e5b10123a.png)
+Face orientation as not to show transparencies in the game
 ![29](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/80af6a121994987.60d1e5b1009ad.png)
 
 # Asset Design: Heal pick up / Invencibility Pick up 
 
 ![30](https://mir-s3-cdn-cf.behance.net/project_modules/fs/57292e121260587.60c2451558e74.png)
+Left: Health / Right: invencibility
 ![30](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/165985121994987.60d1ebc6d0acb.png)
+Programs used to make this game in exception to Unity 
 ![31](https://mir-s3-cdn-cf.behance.net/project_modules/fs/5d763f121260587.60c2451557be0.png)
