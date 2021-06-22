@@ -97,4 +97,4 @@ Left: Health / Right: invencibility
 Programs used to make this game in exception to Unity 
 ![31](https://mir-s3-cdn-cf.behance.net/project_modules/fs/5d763f121260587.60c2451557be0.png)
 
-                                             Thank you ^^
+                                                   Thank you ^^
