@@ -13,6 +13,15 @@ Alien can jump, move fast, wall run, shoot and kick other characters. He can als
 #### Hidden features
 Alien doesn't want to hurt weak and innocent people so when he does it, his skin tone changes to a dark red color. 
 
+### Mechanics
+**Movement**: The player is free to walk around in both levels. The Alien can run in all directions (using arrows or keys WASD), and the movement is continuous. He should dodge obstacles in order to move faster. He is also able to wall-run and jump (key SPACE) to reach raised platforms. Moving is important not only to perform other actions but also to run away from the enemies.
+
+**Shoot**: The player can collect up to 4 weapons (key E), drop them (key Q), and switch between them (using scroll wheel). He can shoot soldiers and scientists (mouse left-click). After killing a soldier, the Alien can collect his weapon as well. The player can also reload his weapon if he has enough ammo (key R).
+
+**Melee**: The player can kick other characters if they are in close range (mouse right-click).
+
+**Other interactions w/ level**: The player can unlock doors and activate other actions (key E).
+
 <br><br>
 
 <img align="left" src="https://i.imgur.com/cXVgTwm.png">
