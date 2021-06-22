@@ -76,7 +76,7 @@ Corridor entrance to the hangar
 ![22](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/aa5af5121994987.60d1e2cf5c6a0.png)
 General view of the hangar
 ![23](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/5e1258121994987.60d1e2cf5e634.png)
-Below level floor view
+Lower floor viewpoint
 ![24](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/86a7ac121994987.60d1e2cf5bec7.png)
 Terminal to activate the Ship
 ![25](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/b57e77121994987.60d1e2cf5cdb1.png)
