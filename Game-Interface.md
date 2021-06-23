@@ -6,7 +6,7 @@ The __Main Menu__ is the first place where the user is met with an interface. In
  - Options: opens the __Options Menu__
  - Quit: quit the game
 
-___TODO: add main menu image___
+![Main Menu Screenshot](https://pasteboard.co/K7VxSeU.png)
 
 
 The __Pause Menu__ is shown to the player when he pauses the game, and present three choices to the player:
