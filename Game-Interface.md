@@ -6,7 +6,7 @@ The __Main Menu__ is the first place where the user is met with an interface. In
  - Options: opens the __Options Menu__
  - Quit: quit the game
 
-![Main Menu Screenshot](https://pasteboard.co/K7VxSeU.png)
+![Main Menu Screenshot](https://i.imgur.com/uqVDEvv.jpg)
 
 
 The __Pause Menu__ is shown to the player when he pauses the game, and present three choices to the player:
@@ -14,7 +14,7 @@ The __Pause Menu__ is shown to the player when he pauses the game, and present t
  - Options: opens the __Options Menu__
  - Back To Menu: discard the current progress and return to the __Main Menu__
 
-___TODO: add pause menu image___
+![Pause Menu Screenshot](https://i.imgur.com/caiiZUm.png)
 
 
 The __Options Menu__ is accessed either from the __Main Menu__ or the __Pause Menu__, it allows the player to tweak:
@@ -22,14 +22,14 @@ The __Options Menu__ is accessed either from the __Main Menu__ or the __Pause Me
  - Sound Effects Volume
  - Mouse Sensitivity
 
-___TODO: add options menu image___
+![Options Menu Screenshot](https://i.imgur.com/dwqjw6g.png)
 
 
 The __Death Screen__ is displayed when the player dies and it offers two choices:
  - Respawn: player respawns at the beginning of the current level
  - Back To Menu: discard the current progress and return to the __Main Menu__
 
-___TODO: add death screen image___
+![Death Screen Screenshot](https://i.imgur.com/miJftoR.png)
 
 
 ## In-Game Interface
@@ -42,12 +42,18 @@ While playing the following information is presented to the player:
    - Ammo: number of extra rounds the player has
  - Horizontal and Vertical Speeds
 
-___TODO: add gui image___
+![UI](https://i.imgur.com/Kim2Xte.png)
 
 When the player picks up a power-up, the GUI also shows the power-up's icon while the effects are active.
 
-___TODO: add gui with power-up image___
+![UI Power-Up](https://i.imgur.com/i82SPJX.png)
+
+
+If the player takes any damage, the borders of the screen will turn red in order to give him feedback.
+
+![Damage Overlay Screenshot](https://i.imgur.com/jdbk4YH.png)
+
 
 During the game the player has to interact with two control modules, and even though we added some visual cues, we still decided to display a very short text telling the player how to interact with this objects.
 
-___TODO: add image of help text___
+![Helper Text Screenshot](https://i.imgur.com/ygbBiGC.png)
