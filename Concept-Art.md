@@ -15,7 +15,7 @@ Hope you enjoy!
 ### General composition of the scenery
 ![Cover](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/c49ebd121994987.60d0f2acac388.png)
 
-# Charcter Design: The Alien 
+# Character Design: The Alien 
 ![0](https://mir-s3-cdn-cf.behance.net/project_modules/fs/0cbb24121260587.60c2451556af3.png)
 ### Artwork and concept
 ![1](https://mir-s3-cdn-cf.behance.net/project_modules/fs/532c6e121260587.60c262fc098c8.png)
