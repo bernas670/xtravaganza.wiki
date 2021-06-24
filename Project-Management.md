@@ -17,7 +17,7 @@ The above listed risks must be carefully managed to ensure the project is well s
 
 Some important milestones regarding the project are:
 | Date | Description | Deliverables |
-| :--: | :---------: | :----------: |
+| :--: | :---------: | :----------- |
 | May, 26th | Intermediate Presentation | No deliverables. Just to present the game's first level, mechanics and art. |
 | June, 17th | Game Submission | Game, source code and a marketing video. To be submitted in both Moodle and itch.io. |
 | June, 18th | Final Presentation | Final presentation of the game using a complete prototype. A slideshow has to be prepared as support for our explanations. |
