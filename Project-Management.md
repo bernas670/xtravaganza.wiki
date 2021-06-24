@@ -7,6 +7,14 @@ Regarding human resources, we have available:
 As this is just a prototype, our budget is null. Therefore, we have to implement things as best as we can without spending money.  
 Interestingly enough, we have already surpassed the budget. We payed 5$ for more space in Git LFS. This service allowed us to use git to share bigger files and still handle them appropriately. By the time we ran out of space in the free tier of Git LFS, we were already too deep in development and with a lot of assets integrated there, so we chose to pay for an extension rather than refactoring and rethinking our big file upload strategy.
 
+From an initial risk analysis, we identified the following risks to the success of the project:
+ * Coordination and communication between devs and the art/sound teams;
+ * Inexperience in integration of 3D models and animations in Unity;
+ * Responsibility overlap on the level design area, which may lead to inconsistent ideas and outcomes;
+ * Late deadline of the project, which may lead to low prioritization of the project in favour of other courses.
+
+The above listed risks must be carefully managed to ensure the project is well succeeded.
+
 Some important milestones regarding the project are:
 | Date | Description | Deliverables |
 | :--: | :---------: | :----------: |
