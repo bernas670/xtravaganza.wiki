@@ -1,4 +1,4 @@
-### Level 1
+## Level 1
 
 <p align="center">
 <img src="https://i.imgur.com/VVEgRxn.png" alt="Level 1 design"/>
@@ -16,14 +16,14 @@ Jumping is not enough to get on top of the first ramp. Therefore, the player has
 Once the player activates the red lighted console (behind the soldier in the picture above), the door is unlocked and gives access to the rest of the level. The remaining doors of this level open automatically to make the military base feel futuristic.  
 The remaining two rooms are merely exploratory, each containing a soldier and some scientists. In these rooms, there might be some weapons and even collectable lore (which we did not implement for this prototype) to incentivize exploration. The elevator, which is the player's goal in this level, is playing music to catch the player's attention and provide an audio clue to where the player is supposed to go. This music can be listened when the player gets to the elevator corridor.
 
-### Transition between levels (cutscene)
+## Transition between levels (cutscene)
 A cutscene was created for the transition between levels. The Alien enters the elevator and his position remains fixed while the cameras travel around its body to show the Alien's entire structure. The elevator soundtrack is happy and light to give the player a small break from all the tension of the game.  
 The elevator includes a mirror, not only to feel more authentic, but also to show the Alien's current colors (it can be either normal or evil)
 
 ![Cutscene](https://img.itch.zone/aW1hZ2UvMTA5MTI3OS82Mjk1NDU1LnBuZw==/original/OXK%2F0S.png)
 
 
-### Last level
+## Last level
 
 <p align="center">
 <img src="https://i.imgur.com/PTeRlEY.png" alt="Level 2 design"/>
