@@ -2,7 +2,7 @@ The game design document contains a lot of stuff! You can read about pretty much
 
 ## Index
 The information is spread across multiple wiki pages. These include:
-* [Character](../Character) - character information on abilities and items;
+* [Characters](../Character) - character information on abilities and items;
 * [Concept Art](../Concept-Art) - gallery of concept art created for the game;
 * [Game Engine](../Game-Engine) - game engine and technical information;
 * [Game Interface](../Game-Interface) - game interface description and examples;
