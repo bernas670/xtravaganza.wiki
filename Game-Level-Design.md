@@ -23,9 +23,19 @@ The elevator includes a mirror, not only to feel more authentic, but also to sho
 ![Cutscene](https://img.itch.zone/aW1hZ2UvMTA5MTI3OS82Mjk1NDU1LnBuZw==/original/OXK%2F0S.png)
 
 
-### Level 2 
-The last level simulates the exterior of Area 51. There are several empty facilities, and inside one of them, there is the Alien's spaceship. He must defeat all his enemies and activate his spaceship to finish the game.
+### Last level
 
-![Level2 main room](https://i.imgur.com/JdF90Cz.png)
+<p align="center">
+<img src="https://i.imgur.com/PTeRlEY.png" alt="Level 2 design"/>
+</p>
 
-![Level2](https://i.imgur.com/PTeRlEY.png)
+We decided to implement the first and last levels for this prototype to provide a small tutorial and then a more complete experience of what the game would feel like.  
+The last level pictures the exterior of Area 51. There are several empty warehouses to make the space more authentic. However, the player can only play inside the one with its spaceship. To ensure that, we created an invisible wall between the warehouse and the crane.  
+This level is wider and more open to allow the player to explore different possibilities to traverse it and take down the enemies.
+
+<p align="center">
+<img src="https://i.imgur.com/JdF90Cz.png" alt="Level 2 main room"/>
+</p>
+
+The goal of the player is to escape, so it has to find a way to activate the Alien's spaceship. This can be accomplished by activating the control panels at the left of the ship (in the image it appears above the ship). If the player gets close to the panels, they will either be prompted to clear the room first (i.e. to kill all soldiers in the hangar) or, if the player has already done so, to press *E* to activate the spaceship and escape.  
+Note that the player is never required to kill the scientists, as that represents part of the morality system in place.
